@@ -1,0 +1,17 @@
+.DS_Store
+Icon?
+._*
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.metadata/
+target/
+bin/
+*.class
+*.log
+node_modules/
+dist/
+.angular/
